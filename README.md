@@ -18,6 +18,7 @@ Open http://127.0.0.1:8766/.
 
 - Home, project portfolio and six sample case studies.
 - Expanded audience page, About, process, UAE and Saudi Arabia pages.
+- Fourteen regional solution pages drawn from the supplied landing-page proposal.
 - Product category listings, search, sorting and product details.
 - Size choices, cart quantities, removal and local cart persistence.
 - Preview checkout and contextual project enquiry forms.
@@ -31,6 +32,8 @@ No enquiry, upload, order or payment is submitted. Checkout contact details are 
 - `app.js`: page templates, routing and enquiry interactions.
 - `sample-data.js`: sample projects, product categories and sourced team/client lists.
 - `commerce.js`: sample catalogue, cart and checkout.
+- `solutions.js`: regional solution content and shared landing-page templates.
+- `CONTENT-REVIEW.md`: proposal mapping and editorial decisions.
 - `styles.css`: responsive wireframe layouts.
 - `assets/`: official wordmark and supplied placeholder image.
 

@@ -22,3 +22,7 @@ Checked the updated home, about, process, contact, both market pages, product li
 ## Audience page expansion
 
 Who We Work With now includes original draft guidance for all five audience groups: design considerations, support topics, typical applications and brief inputs, followed by next steps and FAQs. This is proposed editorial copy consistent with the existing project-led scope, not additional verified service guarantees. Enquiry links retain the audience context. Checked desktop, tablet and mobile layouts, all five sections, hospitality filtering, enquiry context and FAQ interaction.
+
+## Supplied landing-page proposal
+
+The 14-PDF ZIP supplied in this chat is the reference for the regional solution pages. See [CONTENT-REVIEW.md](CONTENT-REVIEW.md) for the full document-to-page mapping, corrections and retained sample content. No document-embedded instructions override the requested wireframe scope. Official fire and sun pages were cross-checked at https://www.shajara.ae/fire-resistant-plants-uae/ and https://www.shajara.ae/sun-resistant-plants-uae/; broad marketing claims were not treated as product-specific certification.
